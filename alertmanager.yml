@@ -1,0 +1,14 @@
+global:
+  resolve_timeout: 5m
+
+route:
+  receiver: 'discord-webhook'
+
+receivers:
+  - name: 'discord-webhook'
+    webhook_configs:
+      - url: 'https://discord.com/api/webhooks/1412901235396313212/C9N7UhJlV6xYxNQY_vtpcuNjEPL-9W1S4NYaHTlRBk8YGDkMcs8xhwMlekqzkMBISJtY'
+        send_resolved: true
+        http_config:
+          headers:
+            Content-Type: "application/json"
